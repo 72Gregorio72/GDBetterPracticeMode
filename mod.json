@@ -1,0 +1,57 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "gpicchio.betterpracticemode",
+	"name": "betterPracticeMode",
+	"version": "v1.0.0",
+	"developer": "gpicchio",
+	"description": "A better practice mod that aims to give you a better feeling respawning from a checkpoint",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"purple-key": {
+			"type": "keybind",
+			"name": "Place purple checkpoint",
+			"description": "Key that places a purple (ghost) checkpoint in practice mode.",
+			"default": "C",
+			"category": "gameplay"
+		},
+		"lead-in": {
+			"type": "float",
+			"name": "Ghost lead-in (seconds)",
+			"description": "How many seconds before the purple checkpoint the ghost starts. 0 = no ghost, plain respawn.",
+			"default": 5.0,
+			"min": 0.0,
+			"max": 30.0,
+			"control": {
+				"slider": true,
+				"arrows": true,
+				"arrow-step": 0.5
+			}
+		},
+		"purple-color": {
+			"type": "color",
+			"name": "Checkpoint color",
+			"description": "Color of the checkpoints placed with C.",
+			"default": "#AA3CFF"
+		},
+		"input-buffer": {
+			"type": "int",
+			"name": "Input buffer (frames)",
+			"description": "If you press this many frames before the ghost ends, you get a click on the first frame you're in control. Holding during the ghost gives a hold.",
+			"default": 5,
+			"min": 0,
+			"max": 30,
+			"control": {
+				"slider": true,
+				"arrows": true
+			}
+		}
+	}
+}
